@@ -168,19 +168,19 @@ See [`docs/GITHUB_PUBLISHING.md`](docs/GITHUB_PUBLISHING.md) for the repository 
 ## Screenshots
 
 ### Dashboard
-![Dashboard](docs/screenshots/Dashboard_Overview.png)
+![Dashboard](docs/screenshots/Dashboard_Overview.jpg)
 
 ### Experiments
-![Experiments](docs/screenshots/Experiment_Details.png)
+![Experiments](docs/screenshots/Experiment_Details.jpg)
 
 ### Add Experiment
-![Experiments](docs/screenshots/Add_Experiment.png)
+![Experiments](docs/screenshots/Add_Experiment.jpg)
 
 ### Cell Monitoring
-![Cell Monitoring](docs/screenshots/Cell_Monitoring.png)
+![Cell Monitoring](docs/screenshots/Cell_Monitoring.jpg)
 
 ### Analytics
-![Analytics](docs/screenshots/Analytics.png)
+![Analytics](docs/screenshots/Analytics.jpg)
 
 ## Roadmap ideas
 
