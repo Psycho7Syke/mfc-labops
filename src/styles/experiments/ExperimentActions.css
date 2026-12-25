@@ -1,0 +1,33 @@
+.experiment-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.experiment-actions button {
+  width: 70px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 5px;
+  gap: 5px;
+  background: rgb(192, 204, 215);
+}
+
+.experiment-actions-edit {
+  color: var(--primary);
+}
+
+.experiment-actions-delete {
+  color: var(--danger);
+}
+
+.experiment-actions-edit:hover {
+  background: rgb(35, 47, 62);
+}
+
+.experiment-actions-delete:hover {
+  background: rgb(35, 47, 62);
+}

@@ -1,0 +1,104 @@
+
+.experiment-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(20, 30, 45, 0.45);
+}
+
+.experiment-modal {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.experiment-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.experiment-modal-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.experiment-modal-header button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  font-size: 23px;
+}
+
+.experiment-modal-header button:hover {
+  background: var(--background);
+}
+
+.experiment-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.experiment-form-group label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.experiment-form-group input,
+.experiment-form-group select,
+.experiment-form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 12px;
+  outline: none;
+}
+
+.experiment-form-group input:focus,
+.experiment-form-group select:focus,
+.experiment-form-group textarea:focus {
+  border-color: var(--primary);
+}
+
+.experiment-form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.experiment-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.experiment-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 500px) {
+  .experiment-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

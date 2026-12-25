@@ -1,0 +1,30 @@
+/* Metric Card */
+.metric-card {
+  background: var(--secondary);;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.metric-card-title {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.metric-card-value {
+  margin-top: 12px;
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.metric-card-value span {
+  font-size: 13px;
+}
+
+.metric-card-description {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--text);
+}

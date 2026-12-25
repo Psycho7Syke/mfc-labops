@@ -1,0 +1,69 @@
+.dashboard-section {
+  padding: 20px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.dashboard-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.dashboard-section-header h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dashboard-section-header span {
+  color: var(--text);
+  font-size: 11px;
+}
+
+.cell-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cell-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+
+.cell-table thead th,
+.cell-table tbody td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+  box-sizing: border-box;
+  color: var(--text);
+}
+
+.cell-table thead th {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cell-table tbody td {
+  font-size: 12px;
+}
+
+.cell-table-voltage{
+  margin-left: 5000px;
+}
+
+.cell-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cell-table tbody tr:hover td{
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 600;
+}

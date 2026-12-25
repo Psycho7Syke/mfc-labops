@@ -1,0 +1,32 @@
+.analytics-chart {
+  min-width: 0;
+  padding: 22px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.analytics-chart-header {
+  margin-bottom: 22px;
+}
+
+.analytics-chart-header h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.analytics-chart-header span {
+  display: block;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.analytics-chart .recharts-cartesian-axis-tick-value {
+  font-size: 11px;
+}
+
+.analytics-chart .recharts-legend-item-text {
+  font-size: 12px;
+}

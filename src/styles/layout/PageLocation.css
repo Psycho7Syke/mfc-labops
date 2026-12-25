@@ -1,0 +1,16 @@
+.page-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.page-location-section,
+.page-location-separator {
+  color: var(--text);
+}
+
+.page-location-name {
+  font-weight: 600;
+  color: var(--text);
+}

@@ -1,0 +1,68 @@
+.dashboard-section {
+  padding: 20px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.dashboard-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.dashboard-section-header h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dashboard-section-header span {
+  color: var(--text);
+  font-size: 11px;
+}
+
+.experiment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.experiment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.experiment-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.experiment-table thead th,
+.experiment-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.experiment-table thead th {
+  background: var(--secondary);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.experiment-table tbody td {
+  color: var(--text);
+}
+
+.experiment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.experiment-table tbody tr:hover td{
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 600;
+}

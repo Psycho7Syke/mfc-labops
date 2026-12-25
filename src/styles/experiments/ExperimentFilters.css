@@ -1,0 +1,47 @@
+.experiment-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.experiment-filters-search,
+.experiment-filters-status {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--secondary-light);
+  color: var(--text);
+  font-size: 12px;
+  outline: none;
+}
+
+.experiment-filters-search {
+  width: 320px;
+  height: 38px;
+}
+
+.experiment-filters-search::placeholder{
+  color: var(--text);
+}
+
+.experiment-filters-status {
+  width: 170px;
+  height: 38px;
+}
+
+.experiment-filters-search:focus,
+.experiment-filters-status:focus {
+  border-color: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .experiment-filters {
+    flex-direction: column;
+  }
+
+  .experiment-filters-search,
+  .experiment-filters-status {
+    width: 100%;
+  }
+}

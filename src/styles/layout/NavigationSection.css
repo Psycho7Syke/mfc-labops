@@ -1,0 +1,13 @@
+.navigation-section-title {
+  margin-bottom: 15px;
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 400;
+  margin-left: 10px;
+}
+
+.navigation-section-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

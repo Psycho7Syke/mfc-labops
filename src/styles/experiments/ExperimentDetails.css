@@ -1,0 +1,59 @@
+.experiment-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.experiment-details-card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.experiment-details-card h3 {
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.experiment-details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.experiment-details-grid > div,
+.experiment-details-description {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.experiment-details-grid span,
+.experiment-details-description span {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.experiment-details-grid strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.experiment-details-description {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.experiment-details-description p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+@media (max-width: 700px) {
+  .experiment-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

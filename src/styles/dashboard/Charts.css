@@ -1,0 +1,20 @@
+.dashboard-chart {
+  min-width: 0;
+  padding: 20px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.dashboard-chart-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.dashboard-chart-description {
+  color: var(--text);
+  font-size: 11px;
+  margin-bottom: 20px;
+}

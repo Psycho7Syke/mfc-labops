@@ -1,0 +1,36 @@
+.status-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0 10px 0;
+  width: 90px; 
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-working,
+.status-running {
+  color: #174a36;
+  background: #b2d6c3;
+}
+
+.status-low-voltage {
+  color: #553c18;
+  background: #b8a582;
+}
+
+.status-reversing {
+  color: #631b1b;
+  background: #a68282;
+}
+
+.status-completed {
+  color: #3569a8;
+  background: #edf3fa;
+}
+
+.status-paused {
+  color: #0a0a0b;
+  background: #c1c2c47e;
+}

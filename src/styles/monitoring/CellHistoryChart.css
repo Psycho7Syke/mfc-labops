@@ -1,0 +1,31 @@
+.cell-history-chart {
+  padding: 20px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.cell-history-chart-header {
+  margin-bottom: 20px;
+}
+
+.cell-history-chart-header h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cell-history-chart-header span {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.cell-history-chart .recharts-cartesian-axis-tick-value {
+  font-size: 11px;
+}
+
+.cell-history-chart .recharts-legend-item-text {
+  font-size: 12px;
+}

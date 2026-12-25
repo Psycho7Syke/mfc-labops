@@ -1,0 +1,23 @@
+/* Button */
+.button {
+  width: 150px;
+  height: 50px;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Primary button */
+.button-primary {
+  background: var(--secondary);
+  color: white;
+}
+
+.button-primary:hover {
+  background: rgb(192, 204, 215);
+  color: var(--text-primary)
+}
+
+

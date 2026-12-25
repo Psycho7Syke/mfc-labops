@@ -1,0 +1,44 @@
+.monitoring-selected-cell {
+  padding: 20px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.monitoring-selected-cell h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.monitoring-selected-cell span {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.monitoring-selected-cell-header{
+  margin-bottom: 15px;
+}
+
+.monitoring-selected-cell-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.monitoring-selected-cell-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.monitoring-selected-cell-metrics span {
+  font-size: 11px;
+  color: var(--text);
+}
+
+.monitoring-selected-cell-metrics strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}

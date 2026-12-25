@@ -1,0 +1,39 @@
+.experiment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.experiment-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.experiment-table thead th,
+.experiment-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.experiment-table thead th {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.experiment-table tbody td {
+  color: var(--text);
+}
+
+.experiment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.experiment-table tbody tr:hover {
+  background: #fafbfc;
+}
+
+.experiment-table-link:hover {
+  text-decoration: underline;
+}
