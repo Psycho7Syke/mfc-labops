@@ -142,9 +142,10 @@ The sample datasets are kept in `src/data/`:
 
 Power values use the relationship:
 
-\[
-P(\mu W) = V(V) \times I(\mu A)
-\]
+$$
+P(\mu\text{W}) = V(\text{V}) \times I(\mu\text{A})
+$$
+
 
 Cell power is displayed as **signed power**. A negative voltage under the assumed measurement polarity convention produces a negative signed result; it should not be interpreted as positive generated output. A low positive voltage is not, by itself, evidence of voltage reversal.
 
@@ -159,7 +160,6 @@ More detail is available in [`docs/SCIENTIFIC_NOTES.md`](docs/SCIENTIFIC_NOTES.m
 - Experiment changes are shared across the routed pages while the app is running, but are not persisted after refresh.
 - The monitoring history is a demonstration dataset, not a separate verified measurement history for every cell.
 - CSV import/export and dedicated Data Management / Settings pages are not implemented in this repository version.
-- The application is designed primarily for desktop and laptop use.
 
 ## Publishing to GitHub
 
@@ -167,15 +167,20 @@ See [`docs/GITHUB_PUBLISHING.md`](docs/GITHUB_PUBLISHING.md) for the repository 
 
 ## Screenshots
 
-Add current screenshots of the running application to `docs/screenshots/` and link them here. Suggested captures:
+### Dashboard
+![Dashboard](docs/screenshots/Dashboard_Overview.png)
 
-1. Dashboard overview
-2. Experiment list and add/edit modal
-3. Experiment details
-4. Cell monitoring
-5. Analytics
+### Experiments
+![Experiments](docs/screenshots/Experiment_Details.png)
 
-Do not use screenshots containing real personal, institutional, or confidential data.
+### Add Experiment
+![Experiments](docs/screenshots/Add_Experiment.png)
+
+### Cell Monitoring
+![Cell Monitoring](docs/screenshots/Cell_Monitoring.png)
+
+### Analytics
+![Analytics](docs/screenshots/Analytics.png)
 
 ## Roadmap ideas
 
